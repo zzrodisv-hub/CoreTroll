@@ -1,0 +1,27 @@
+name: CoreTroll
+version: 1.0.0
+main: ru.coretroll.CoreTrollPlugin
+api-version: '1.21'
+authors: [zrodisv]
+description: Троллинг-меню /troll - ядерка, шахеды, ракеты, ТЦК, психушка, управляемый транспорт
+
+commands:
+  troll:
+    description: Открыть меню троллинга
+    usage: /troll [игрок]
+    permission: coretroll.use
+  coretroll:
+    description: Управление плагином CoreTroll
+    usage: /coretroll reload
+    permission: coretroll.reload
+
+permissions:
+  coretroll.use:
+    description: Доступ к меню /troll
+    default: op
+  coretroll.reload:
+    description: Перезагрузка конфига
+    default: op
+  coretroll.exempt:
+    description: Иммунитет к троллингу
+    default: false
